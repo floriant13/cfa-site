@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CFA – CrossFit Aix</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #0b0b0c;
+      color: white;
+      margin: 0;
+      text-align: center;
+    }
+    header { background: #111; padding: 20px; font-size: 1.5em; font-weight: bold; }
+    section { padding: 40px 20px; max-width: 900px; margin: auto; }
+    h1, h2 { color: #e11d48; }
+    a.btn {
+      display: inline-block; padding: 12px 24px; margin: 10px;
+      background: #e11d48; color: white; text-decoration: none; border-radius: 8px;
+    }
+    table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+    th, td { border: 1px solid #333; padding: 10px; }
+    th { background: #e11d48; }
+    footer { background: #111; padding: 20px; color: #aaa; margin-top: 40px; }
+    input, select {
+      padding: 8px; margin: 5px; border: none; border-radius: 4px; width: 80%;
+    }
+    button {
+      background: #e11d48; color: white; border: none; padding: 10px 20px; border-radius: 8px; font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <header>CFA — CrossFit Aix</header>
+
+  <section>
+    <h1>Bienvenue chez CrossFit Aix</h1>
+    <p>Entraînements fonctionnels, intensité contrôlée, progression garantie.</p>
+    <a href="#reservation" class="btn">Réserver une séance d’essai</a>
+    <a href="#tarifs" class="btn" style="background:white;color:black;">Voir les tarifs</a>
+  </section>
+
+  <section id="planning">
+    <h2>Planning des cours</h2>
+    <table>
+      <tr><th>Jour</th><th>Horaires</th><th>Cours</th></tr>
+      <tr><td>Lundi</td><td>7h / 10h30 / 11h30 / 12h30 / 17h / 18h / 19h</td><td>WOD</td></tr>
+      <tr><td>Mardi</td><td>7h / 11h30 / 12h30 / 17h / 18h / 19h</td><td>WOD + Gymnastique</td></tr>
+      <tr><td>Mercredi</td><td>11h30 / 12h30 / 17h / 18h / 19h</td><td>WOD + Endurance</td></tr>
+      <tr><td>Jeudi</td><td>7h / 10h30 / 11h30 / 12h30 / 17h / 18h / 19h</td><td>WOD + Haltérophilie</td></tr>
+      <tr><td>Vendredi</td><td>11h30 / 12h30 / 17h / 18h / 19h</td><td>WOD</td></tr>
+    </table>
+  </section>
+
+  <section id="reservation">
+    <h2>Réserver une séance d’essai</h2>
+    <form action="https://formspree.io/f/xzzjqdjg" method="POST">
+      <input name="Nom" placeholder="Votre nom" required><br>
+      <input name="Email" type="email" placeholder="Votre email" required><br>
+      <button type="submit">Envoyer</button>
+    </form>
+  </section>
+
+  <section id="tarifs">
+    <h2>Tarifs</h2>
+    <p>Séance découverte : <b>gratuite</b></p>
+    <p>Carnet 10 séances : <b>140 €</b></p>
+    <p>Mensuel illimité : <b>89 €/mois</b></p>
+    <p>Annuel illimité : <b>890 € (1 ou 2 fois)</b></p>
+  </section>
+
+  <footer>© 2025 CrossFit Aix (CFA) — Tous droits réservés.</footer>
+</body>
+</html>
