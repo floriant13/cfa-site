@@ -65,7 +65,7 @@ nav+.btn{margin-left:0}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.2) 0%,rgba(0,0,0,.35) 40%,rgba(0,0,0,.85) 100%)}
 .hero>.wrap{position:relative;z-index:1;align-self:end;width:100%;padding-block:120px 48px}
 .hero .kicker{font-size:14px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#d9d9d9;margin-bottom:18px}
-.hero h1{font-size:clamp(56px,9vw,132px);color:var(--w);line-height:.88}
+.hero h1{font-size:clamp(28px,6.8vw,100px);color:var(--w);line-height:.88}
 .hero .big{max-width:46ch;color:#e2e2e2;margin-top:24px}
 .strip{position:relative;z-index:1;border-top:1px solid rgba(255,255,255,.25);background:rgba(0,0,0,.55)}
 .strip .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
@@ -100,6 +100,8 @@ nav+.btn{margin-left:0}
 .coach-grid{display:grid;grid-template-columns:minmax(0,.62fr) minmax(0,1.38fr);gap:clamp(32px,5vw,72px);align-items:stretch}
 .coach-grid>img{width:100%;height:0;min-height:100%;object-fit:cover;object-position:center 62%;filter:grayscale(1) brightness(1.1)}
 .coach .txt{max-width:720px}
+#coach .coach-grid>img{filter:brightness(1.12)}
+#prive .coach-grid>img{filter:none}
 #essai{padding-bottom:clamp(40px,5vw,72px)}
 #coach{padding-top:0}
 .coach .btn{background:var(--k);border-color:var(--k);color:var(--w)}
@@ -169,6 +171,7 @@ nav+.btn{margin-left:0}
 .g::after{content:"";position:absolute;inset:0;box-shadow:inset 0 0 70px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.08);pointer-events:none}
 .paper .cathy img,.coach-grid>img{box-shadow:0 2px 4px rgba(0,0,0,.12),0 16px 30px -10px rgba(0,0,0,.28),0 40px 70px -30px rgba(0,0,0,.35)}
 .g figcaption{position:absolute;left:0;bottom:0;background:var(--k);color:var(--w);font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;padding:6px 12px}
+.g figcaption{display:none}
 .g.empty{background:#222 url(assets/lys-light.png) center 42%/44px no-repeat;opacity:.8}
 .g.empty figcaption::before{content:"[Photo à ajouter] ";color:#888}
 /* avis */
@@ -259,9 +262,9 @@ footer{padding-bottom:calc(100px + env(safe-area-inset-bottom,0px))}
     <source src="assets/hero.mp4" type="video/mp4">
   </video>
   <div class="wrap">
-    <p class="kicker">La box de CrossFit de référence depuis 2012</p>
-    <h1>Venez<br>essayer.</h1>
-    <p class="big">La première séance est pour nous. On vous accueille à CrossFit Aix-en-Provence, avec un coach à vos côtés et une ambiance où l'on se sent vite chez soi.</p>
+    <p class="kicker">Votre box de CrossFit à Aix depuis 2012</p>
+    <h1>CrossFit<br>Aix-en-Provence</h1>
+    <p class="big">La première séance est pour nous. On vous accueille à CrossFit Aix-en-Provence, que vous soyez débutant ou confirmé : des séances encadrées par un coach certifié et une ambiance où l'on se sent vite chez soi.</p>
     <div class="actions">
       <a class="btn cal" href="#" target="_blank" rel="noopener">Réserver ma séance gratuite <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       <a class="btn line" href="#planning">Voir le planning</a>
@@ -410,12 +413,12 @@ footer{padding-bottom:calc(100px + env(safe-area-inset-bottom,0px))}
       <h2>Une communauté soudée depuis 2012</h2>
     </div>
     <div class="ggrid">
-      <figure class="g big"><img src="assets/galerie-1.jpg" alt="Une membre s'échauffe en fente, bras tendus vers les anneaux, devant le mur UNBROKEN pendant un cours" loading="lazy" style="object-position:center 45%" onerror="this.parentNode.classList.add('empty');this.remove()"><figcaption>Cours en action</figcaption></figure>
+      <figure class="g big"><img src="assets/galerie-1.jpg" alt="Une membre s'échauffe en fente, bras tendus vers les anneaux, devant le mur UNBROKEN pendant un cours" loading="lazy" style="object-position:center 45%;filter:none" onerror="this.parentNode.classList.add('empty');this.remove()"><figcaption>Cours en action</figcaption></figure>
       <figure class="g"><img src="assets/gym.jpg" alt="Une membre enchaîne des toes-to-bar à la barre de traction pendant un cours" loading="lazy" style="object-position:center 52%"><figcaption>Gymnastique</figcaption></figure>
-      <figure class="g"><img src="assets/galerie-2.jpg" alt="Coachs et participantes pendant un cours CrossFit Kids, devant le tableau de la séance" loading="lazy" style="object-position:center 45%" onerror="this.parentNode.classList.add('empty');this.remove()"><figcaption>CrossFit Kids</figcaption></figure>
-      <figure class="g"><img src="assets/galerie-3.jpg" alt="Un membre soulève une barre au-dessus de la tête pendant un cours d'haltérophilie" loading="lazy" style="object-position:center 38%" onerror="this.parentNode.classList.add('empty');this.remove()"><figcaption>Haltérophilie</figcaption></figure>
+      <figure class="g"><img src="assets/galerie-2.jpg" alt="Coachs et participantes pendant un cours CrossFit Kids, devant le tableau de la séance" loading="lazy" style="object-position:center 45%;filter:none" onerror="this.parentNode.classList.add('empty');this.remove()"><figcaption>CrossFit Kids</figcaption></figure>
+      <figure class="g"><img src="assets/galerie-3.jpg" alt="Un membre soulève une barre au-dessus de la tête pendant un cours d'haltérophilie" loading="lazy" style="object-position:center 38%;filter:none" onerror="this.parentNode.classList.add('empty');this.remove()"><figcaption>Haltérophilie</figcaption></figure>
       <figure class="g"><img src="assets/salle-3.jpg" alt="Le mur peint CrossFit Aix-en-Provence, les anneaux et les rameurs de la salle" loading="lazy" style="object-position:center 40%"><figcaption>La salle</figcaption></figure>
-      <figure class="g wide"><img src="assets/galerie-4.jpg" alt="Une membre prépare un squat avec une barre chargée devant le mur CrossFit Aix-en-Provence" loading="lazy" style="object-position:center 44%" onerror="this.parentNode.classList.add('empty');this.remove()"><figcaption>Team WOD et événements</figcaption></figure>
+      <figure class="g wide"><img src="assets/galerie-4.jpg" alt="Une membre prépare un squat avec une barre chargée devant le mur CrossFit Aix-en-Provence" loading="lazy" style="object-position:center 44%;filter:none" onerror="this.parentNode.classList.add('empty');this.remove()"><figcaption>Team WOD et événements</figcaption></figure>
       <figure class="g wide"><img src="assets/equipe.jpg" alt="La communauté Unbroken réunie" loading="lazy" style="object-position:center 30%"><figcaption>La communauté</figcaption></figure>
     </div>
   </div>
@@ -515,7 +518,7 @@ footer{padding-bottom:calc(100px + env(safe-area-inset-bottom,0px))}
 {
   // ===== À PERSONNALISER =====
   const CALENDLY = "https://calendly.com/perignacmarianne/unbroken-crossfit-seance-essai";
-  const CONTACT_EMAIL = "contact@crossfitaix.com";
+  const CONTACT_EMAIL = "crossfitaixenprovence@gmail.com";
   const DROPIN = "https://app.peppy.cool/boxes/crossfit-aix-en-provence/cko2xu9ynxy8f0883okizjctw/book/dropin/";
   const OFFRES = "https://app.peppy.cool/boxes/crossfit-aix-en-provence/cko2xu9ynxy8f0883okizjctw/offers/";
   const GOOGLE_AVIS = "https://search.google.com/local/reviews?placeid=ChIJ_4924iTtyRIRNXo9rJ8Y0Lw"; // avis Google de la box
